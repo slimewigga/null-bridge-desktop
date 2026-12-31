@@ -26,7 +26,7 @@ try {
     Copy-Item -Path 'node_modules/electron/dist/*' -Destination $build -Recurse
     Rename-Item -LiteralPath (Join-Path $build 'electron.exe') -NewName "NULL Bridge $label.exe"
 
-    Copy-Item -LiteralPath '../LICENSE' -Destination $build
+    Copy-Item -LiteralPath '../LICENSE' -Destination (Join-Path $build 'LICENSE-NULL-BRIDGE.txt')
     $notices = New-Item -ItemType Directory -Path (Join-Path $build 'ThirdPartyLicenses')
     foreach ($dependency in 'react','react-dom','scheduler') {
         $manifest = Get-Content -LiteralPath "node_modules/$dependency/package.json" -Raw | ConvertFrom-Json
