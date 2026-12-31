@@ -1,0 +1,20 @@
+{
+  "name": "null-bridge-desktop",
+  "version": "0.7.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "build": "esbuild dashboard.tsx --bundle --platform=browser --target=chrome120 --minify --outfile=dist/dashboard.js",
+    "start": "npm run build && electron .",
+    "smoke": "npm run build && electron . --smoke"
+  },
+  "dependencies": {
+    "null-bridge": "file:..",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "esbuild": "0.28.2"
+  }
+}

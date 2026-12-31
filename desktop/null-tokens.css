@@ -1,0 +1,31 @@
+:root {
+  --void:#111111;
+  --acid:#e5ff45;
+  --bone:#f2f2ee;
+  --glitch:#a18aff;
+
+  --font-interface:"Segoe UI Variable", "Segoe UI", system-ui, sans-serif;
+  --font-technical:"JetBrains Mono", Consolas, monospace;
+  --space-1:4px; --space-2:8px; --space-3:12px; --space-4:16px;
+  --space-5:24px; --space-6:32px; --space-7:48px;
+  --radius-control:6px; --radius-panel:10px;
+  --stroke:1px; --shadow-raised:0 12px 32px rgb(0 0 0 / 14%);
+  --motion-fast:140ms; --motion-ease:cubic-bezier(.2,.8,.2,1);
+  --icon-size:18px;
+
+  color-scheme:dark;
+  --canvas:var(--void); --rail:#121211; --surface:#1a1b18; --subtle:#151613;
+  --line:#363831; --ink:var(--bone); --muted:#a9aba0;
+  --accent:var(--acid); --accent-soft:#292f16; --accent-on:var(--void);
+  --ai:var(--glitch); --warning:#efc77c; --danger:#f4aaa1;
+  --diff-add:#23331d; --diff-remove:#392322;
+}
+:root[data-theme="light"] {
+  color-scheme:light;
+  --canvas:var(--bone); --rail:#eaeaE4; --surface:#fafaf7; --subtle:#edede7;
+  --line:#d3d5c9; --ink:var(--void); --muted:#53564c;
+  --accent:#4a5800; --accent-soft:#dfe8a6; --accent-on:var(--void);
+  --ai:#6346b1; --warning:#83560a; --danger:#9a342a;
+  --diff-add:#e4eed0; --diff-remove:#f7dfda;
+}
+@media (prefers-reduced-motion: reduce) { :root { --motion-fast:0ms; } }

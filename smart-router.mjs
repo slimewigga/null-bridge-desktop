@@ -1,0 +1,1 @@
+﻿import {selectRoutes} from "./selection.mjs"; import {applyAvailability} from "./availability.mjs"; export function selectHealthyRoutes(job,routes,health,now=Date.now()){return selectRoutes(job,applyAvailability(routes,health,now));}
